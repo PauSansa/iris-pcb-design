@@ -496,7 +496,7 @@
       {
         "clearance": 0.2,
         "name": "Power",
-        "pcb_color": "rgb(255, 26, 0)",
+        "pcb_color": "rgb(255, 0, 194)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
@@ -528,7 +528,7 @@
     "last_paths": {
       "gencad": "",
       "idf": "",
-      "netlist": "avisador-esp-pcb.net",
+      "netlist": "iris-esp-pcb.net",
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
