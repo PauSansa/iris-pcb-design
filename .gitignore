@@ -1,5 +1,5 @@
 # KiCad build artifacts
-gerbers*
+gerbers.*
 DRC.rpt
 ERC.rpt
 fp-info-cache
