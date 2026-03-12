@@ -1,0 +1,8 @@
+# KiCad build artifacts
+gerbers*
+DRC.rpt
+ERC.rpt
+fp-info-cache
+iris-esp-pcb.net
+iris-esp-pcb-backups/
+report.txt
